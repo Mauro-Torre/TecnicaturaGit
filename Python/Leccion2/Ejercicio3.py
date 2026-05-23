@@ -1,19 +1,16 @@
-nota = float(input("Ingrese una nota del 0 al 10: "))
+mes = int(input("Ingrese un mes del año (1-12): "))
 
-if nota >= 9 and nota <= 10:
-    print("A")
+if mes >= 1 and mes <= 3:
+    print("La estacion es Verano")
 
-elif nota >= 8 and nota < 9:
-    print("B")
+elif mes >= 4 and mes <= 6:
+    print("La estacion es Otoño")
 
-elif nota >= 7 and nota < 8:
-    print("C")
+elif mes >= 7 and mes <= 9:
+    print("La estacion es Invierno")
 
-elif nota >= 6 and nota < 7:
-    print("D")
-
-elif nota >= 0 and nota < 6:
-    print("F")
+elif mes >= 10 and mes <= 12:
+    print("La estacion es Primavera")
 
 else:
-    print("El valor ingresado es incorrecto")
+    print("Mes invalido")
