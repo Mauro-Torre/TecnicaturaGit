@@ -73,7 +73,7 @@ public class HolaMundo {
         System.out.println("Valor minimo del Long:"+ Long.MIN_VALUE);
         System.out.println("Valor maximo del Long:"+ Long.MAX_VALUE);*/
         
-        float numFloat = 3.4028235E38F;
+        /*float numFloat = 3.4028235E38F;
         System.out.println("numFloat = " + numFloat);
         System.out.println("El valor minimo de float:"+ Float.MIN_VALUE);
         System.out.println("El valor minimo de float:"+ Float.MAX_VALUE);
@@ -81,7 +81,84 @@ public class HolaMundo {
         double numDouble = 1.7976931348623157E308;
         System.out.println("numDouble = " + numDouble);
         System.out.println("El valor minimo de Double:"+ Double.MIN_VALUE);
-        System.out.println("El valor minimo de Double:"+ Double.MAX_VALUE);
+        System.out.println("El valor minimo de Double:"+ Double.MAX_VALUE);*/
+        
+        // Inferencias de tipos var y tipos primitivos
+        /*var numEntero = 20; // Las literales sin punto automaticamente son de tipo int
+        System.out.println("numEntero = " + numEntero);
+        var numFloat = 10.0F; // Automaticamente con el punto se trasforma en double
+        System.out.println("numFloat = " + numFloat);
+        var numDouble = 10.0; 
+        System.out.println("numDouble = " + numDouble);*/
+        
+        //Tipos primitivos char 
+        /*char miVariableChar = 'a';
+        System.out.println("miVariableChar = " + miVariableChar);
+        
+        char varCaracter = '\u0024'; // Indicamos a Java la asignacion con el codigo unicode
+        System.out.println("varCaracter = " + varCaracter);
+        char varCaracterDecimal = 36; // Valor decimal del juego de caracteres unicode
+        System.out.println("varCaracterDecimal = " + varCaracterDecimal);
+        char varCaracterSimbolo = '$'; // Un caracter especial, podemos copiar y pegar desde unicode
+        System.out.println("varCaracterSimbolo = " + varCaracterSimbolo);
+        
+        var varCaracter1 = '\u0024'; // Indicamos a Java la asignacion con el codigo unicode
+        System.out.println("varCaracter1 = " + varCaracter1);
+        var varCaracterDecimal1 = (char)36; // Valor entero y le asigna un tipo int
+        System.out.println("varCaracterDecimal1 = " + varCaracterDecimal1);
+        var varCaracterSimbolo1 = '$'; // Un caracter especial, podemos copiar y pegar desde unicode
+        System.out.println("varCaracterSimbolo1 = " + varCaracterSimbolo1);
+        
+        int varEnteroChar = '$';
+        System.out.println("varEnteroChar = " + varEnteroChar);
+        int caracterChar = 'b';
+        System.out.println("caracterChar = " + caracterChar);*/
+        
+        // Tipos primitivos tipos booleanos 
+        /*var varBool = false;
+        System.out.println("varBool = " + varBool);
+        
+        if (varBool){
+            System.out.println("La bandera es verde");
+        }
+        else{
+            System.out.println("La bandera es roja");
+        }
+        
+        // Algoritmo: ¿es mayor de edad?
+        var edad = 30; // Literal tener presente la inferencia de tipos
+        //var adulto = edad >= 18; // Esta es una expresion booleana
+        if (edad >= 18){
+            System.out.println("Eres mayor de edad");
+        }
+        else{
+            System.out.println("Eres menor de edad");
+        }*/
+        
+        // Conversion de tipos primitivos
+//        var edad = Integer.parseInt("20");
+//        System.out.println("edad = " + (edad + 1));
+//        var valorPI = Double.parseDouble("3.1416");
+//        System.out.println("valorPI = " + valorPI);
+//        
+//        // Pedir un valor
+          var entrada = new Scanner(System.in);
+//        System.out.println("Digite su edad");
+//        edad = Integer.parseInt(entrada.nextLine());
+//        System.out.println("edad = " + edad);
+        
+        // Conversion de tipos primitivos en Java parte 2
+        var edadTexto = String.valueOf(10); 
+        System.out.println("edadTexto = " + edadTexto);
+        
+        var fraseChar = "programadores".charAt(4);
+        System.out.println("fraseChar = " + fraseChar);
+        
+        System.out.println("Digite un caracter: ");
+        fraseChar = entrada.nextLine().charAt(0);
+        System.out.println("fraseChar = " + fraseChar);
+        
+        
     }
 }
 
