@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="49d32d82-4d04-4c57-987f-1e3527fc0ff1" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/../Clase2/.idea/Clase2.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Clase3/.idea/Clase3.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Clase3/Clase3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Clase3/Ejercicio1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Clase3/Ejercicio2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Clase4/.idea/Clase4.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Clase4/Clase4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Clase4/Ejercicio1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Clase4/Ejercicio2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Clase4/Ejercicio3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Clase5/.idea/Clase5.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Clase5/Clase5.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Clase5/Ejercicio1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Clase5/Ejercicio2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Clase5/Ejercicio3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Clase5/Ejercicio4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/Clase6.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Clase6.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Ejercicio1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Ejercicio2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Ejercicio3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Ejercicio4.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Clase7/Clase7.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Clase7/Ejercicio3.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../Leccion3/.idea/Leccion3.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/../../.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Class-Git/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/../../Class-Git/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Class-Git/historia.txt" beforeDir="false" afterPath="$PROJECT_DIR$/../../Class-Git/historia.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Java/Clase3/build.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Java/Clase3/build.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Java/Clase3/nbproject/build-impl.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Java/Clase3/nbproject/build-impl.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Java/Clase3/nbproject/genfiles.properties" beforeDir="false" afterPath="$PROJECT_DIR$/../../Java/Clase3/nbproject/genfiles.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Java/Clase3/nbproject/project.properties" beforeDir="false" afterPath="$PROJECT_DIR$/../../Java/Clase3/nbproject/project.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Java/Clase3/nbproject/project.xml" beforeDir="false" afterPath="$PROJECT_DIR$/../../Java/Clase3/nbproject/project.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../Java/HolaMundo/src/HolaMundo.java" beforeDir="false" afterPath="$PROJECT_DIR$/../../Java/HolaMundo/src/HolaMundo.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../JavaScript/Leccion03/03-01-OperadoresJavaScript-UJS.js" beforeDir="false" afterPath="$PROJECT_DIR$/../../JavaScript/Leccion03/03-01-OperadoresJavaScript-UJS.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../../JavaScript/Sintaxis Js y Java .txt" beforeDir="false" afterPath="$PROJECT_DIR$/../../JavaScript/Sintaxis Js y Java .txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Leccion2/Ejercicio1.py" beforeDir="false" afterPath="$PROJECT_DIR$/../Leccion2/Ejercicio1.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Leccion3/Ejercicio1.py" beforeDir="false" afterPath="$PROJECT_DIR$/../Leccion3/Ejercicio1.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Leccion3/Ejercicio2.py" beforeDir="false" afterPath="$PROJECT_DIR$/../Leccion3/Ejercicio2.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Leccion3/Ejercicio3.py" beforeDir="false" afterPath="$PROJECT_DIR$/../Leccion3/Ejercicio3.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Leccion3/Ejercicio4.py" beforeDir="false" afterPath="$PROJECT_DIR$/../Leccion3/Ejercicio4.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Leccion3/Ejercicio5.py" beforeDir="false" afterPath="$PROJECT_DIR$/../Leccion3/Ejercicio5.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Leccion3/Ejercicio6.py" beforeDir="false" afterPath="$PROJECT_DIR$/../Leccion3/Ejercicio6.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Leccion3/Ejercicio7.py" beforeDir="false" afterPath="$PROJECT_DIR$/../Leccion3/Ejercicio7.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/../Leccion3/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/../Leccion3/main.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../.." />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3F8MjrgoOAuOt1kLiG7aZ4FtAcI" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.Ejercicio3.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/Grimmjow/TecnicaturaGit/Python/Clase6&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RunManager" selected="Python.Ejercicio3">
+    <configuration name="Clase6" type="PythonConfigurationType" factoryName="Python" nameIsGenerated="true">
+      <module name="Clase6" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="C:\Users\Grimmjow\TecnicaturaGit\Python\Clase6\Clase6.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Ejercicio3" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="Clase6" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/Ejercicio3.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.Ejercicio3" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-b63d5a1f7c97-b61e75351b1f-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-261.22158.340" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="49d32d82-4d04-4c57-987f-1e3527fc0ff1" name="Changes" comment="" />
+      <created>1781452380366</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1781452380366</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
